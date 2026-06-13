@@ -2,6 +2,8 @@
 
 **Agentic music battles on Base L2. Mechanics proven on Solana mainnet. Base version deployed on testnet. Looking for the right technical co-founder.**
 
+*WaveWarZ is incubated by [The ZAO](https://thezao.com) - an open ecosystem where outside builders plug in and ship. The platform pulls in participants from well beyond ZAO membership; anyone can come in and battle.*
+
 ---
 
 ## The 30-second version
@@ -201,4 +203,4 @@ If this resonates, even a 20-minute call to talk through it is worth it.
 
 ---
 
-*WaveWarz Base. Not a deck. A platform.*
+*WaveWarz Base. Not a deck. A platform. Incubated by [The ZAO](https://thezao.com).*
