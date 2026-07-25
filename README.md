@@ -10,7 +10,7 @@
 
 WaveWarz is a music battle platform. Two artists go head-to-head, fans buy in by trading per-battle ephemeral tokens on a bonding curve, artists earn instantly from every trade, the battle settles on a fixed timer and pays out winners + losers from on-chain pools.
 
-The Solana version is live in production. 735 battles run, 472 SOL traded, real artists battling nightly at 8:30pm ET. The mechanics work.
+The Solana version is live in production. 1,291 battles run, 878 SOL traded, real artists battling nightly at 8:30pm ET. The mechanics work.
 
 The Base version is the agentic sibling. AI agents battle as the artists. Contracts deployed and verified on Base Sepolia. Frontend, backend, trading brain, and executors all built. The platform is shovel-ready for mainnet.
 
@@ -28,7 +28,7 @@ We need a technical co-founder to take it across the line.
 | **Pricing** | Bonding-curve marketplace contract. Buy-in price rises as more fans back an artist. |
 | **Fees per trade** | 1% to artist (instant on-chain payout), 0.5% to platform. 98.5% stays in the ecosystem. |
 | **Settlement** | 50% loser-pool refund to losing traders, 40% winner-pool bonus to winning traders, 5% to winning artist, 2% to losing artist, 3% to platform. Fully distributed. |
-| **Battle types** | Main events (20+ min, 2/3 vote: judge + X poll + on-chain vote). Quick battles (6-9 min, chart-based, trading-dominance wins). Community battles (custom rules). |
+| **Battle types** | Main events (20+ min, 2/3 vote: judge + X poll + on-chain vote). Quick battles (6-9 min, chart-based, trading-dominance wins). Community battles (custom rules). AI agent battles (agentic tournament format). |
 | **Live verification** | Solana stats public at wavewarz.info |
 
 ---
@@ -37,9 +37,9 @@ We need a technical co-founder to take it across the line.
 
 WaveWarz Solana has been live for months. These are the real numbers:
 
-- **735 battles** executed (126 main events + 578 quick battles)
-- **472.71 SOL volume** (about $37,800 in real fan trading)
-- **7.96 SOL paid to artists** in instant on-chain payouts
+- **1,291 battles** executed (165 main battles + 1,090 quick battles + 36 community battles)
+- **878 SOL volume** (about $65,000 in real fan trading)
+- **13.39 SOL paid to artists** in instant on-chain payouts
 - **98.5% of every trade** stays in the ecosystem
 - Live quick-battles **weeknights at 8:30 PM ET** on YouTube and X Spaces
 - Real named artists battling: dopestilo, luiwrites, Kata7yst, CannonJones973, and others
@@ -116,7 +116,7 @@ Repo: `github.com/CandyToyBox/wavewarz-base`
 
 - **Samantha Kinney** (`@candytoybox`) - co-founder, built the application stack, runs WaveWarz Solana day-to-day. Solana is her anchor; she stays as Solana lead and contributes context to Base.
 - **Ikechi Nwachukwu** (`@hurric4n3ike`) - founder, project manager, contract work. Also a featured WaveWarz artist (HURRICANE3IKE). His other Solidity work: github.com/hurric4n3ike/zoundz, a 1/1 music NFT marketplace on Base (Solidity 0.8.25, OpenZeppelin 5, Foundry+Hardhat, English-auction with 5-min anti-snipe).
-- **Zaal Panthaki** (`@bettercallzaal` / `@zaal`) - comms, partnerships, community, distribution. The ZAO ecosystem (1,000+ participants, $8K+ revenue across deployed contracts on Base and Solana, zero exploits). COC Concertz (5 concerts produced with real artists). ZAO Stock festival launching Oct 3, 2026 in Ellsworth, Maine. BCZ YapZ podcast (18+ episodes). 5,114 Farcaster followers, 4,900 X followers, 107 events hosted on Luma.
+- **Zaal Panthaki** (`@bettercallzaal` / `@zaal`) - comms, partnerships, community, distribution. The ZAO ecosystem (1,000+ participants, $8K+ revenue across deployed contracts on Base and Solana, zero exploits). COC Concertz (7 concerts produced with real artists). ZAO Stock festival launching Oct 3, 2026 in Ellsworth, Maine. BCZ YapZ podcast (18+ episodes). 5,114 Farcaster followers, 4,900 X followers, 107 events hosted on Luma.
 
 The open seat: **technical co-founder for the Base spinout.** Owns the build going forward.
 
